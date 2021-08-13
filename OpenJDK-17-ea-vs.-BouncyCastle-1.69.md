@@ -42,19 +42,19 @@ AesBenchmarks.decrypt          BC     AES/ECB/NoPadding  thrpt   10   159.483 ±
 AesBenchmarks.decrypt          BC  AES/ECB/PKCS5Padding  thrpt   10   157.296 ±   0.491  ops/s
 AesBenchmarks.decrypt          BC     AES/GCM/NoPadding  thrpt   10    66.974 ±   2.362  ops/s
 
-# ChaCha20 Decryption
-Benchmark                         (algorithm)  (provider)   Mode  Cnt    Score   Error  Units
-ChaCha20Benchmarks.decrypt           ChaCha20      SunJCE  thrpt   10  357.844 ± 0.838  ops/s
-ChaCha20Benchmarks.decrypt           ChaCha20          BC  thrpt   10  153.877 ± 0.254  ops/s
-ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305      SunJCE  thrpt   10  220.484 ± 3.285  ops/s
-ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305          BC  thrpt   10  101.940 ± 0.517  ops/s
-
 # ChaCha20 Encryption
 Benchmark                         (algorithm)  (provider)   Mode  Cnt    Score   Error  Units
 ChaCha20Benchmarks.encrypt           ChaCha20      SunJCE  thrpt   10  364.264 ± 8.864  ops/s
 ChaCha20Benchmarks.encrypt           ChaCha20          BC  thrpt   10  156.046 ± 0.434  ops/s
 ChaCha20Benchmarks.encrypt  ChaCha20-Poly1305      SunJCE  thrpt   10  219.863 ± 0.309  ops/s
 ChaCha20Benchmarks.encrypt  ChaCha20-Poly1305          BC  thrpt   10  117.792 ± 0.713  ops/s
+
+# ChaCha20 Decryption
+Benchmark                         (algorithm)  (provider)   Mode  Cnt    Score   Error  Units
+ChaCha20Benchmarks.decrypt           ChaCha20      SunJCE  thrpt   10  357.844 ± 0.838  ops/s
+ChaCha20Benchmarks.decrypt           ChaCha20          BC  thrpt   10  153.877 ± 0.254  ops/s
+ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305      SunJCE  thrpt   10  220.484 ± 3.285  ops/s
+ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305          BC  thrpt   10  101.940 ± 0.517  ops/s
 
 # Message Digest
 Benchmark                (algorithm)  (provider)   Mode  Cnt     Score    Error  Units
