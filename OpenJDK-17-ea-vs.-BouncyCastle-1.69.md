@@ -1,4 +1,7 @@
 ```
+# CPU: AMD EPYC 7K62 48-Core Processor
+# OS: CentOS Linux release 7.2 (Final)
+#
 # JMH version: 1.33
 # VM version: JDK 17-ea, OpenJDK 64-Bit Server VM, 17-ea+10-723
 # VM options: -server -Xms1024M -Xmx1024M
