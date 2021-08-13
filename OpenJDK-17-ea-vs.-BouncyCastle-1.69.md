@@ -12,69 +12,93 @@
 # Threads: 1 thread, will synchronize iterations
 # Benchmark mode: Throughput, ops/time
 
-Benchmark              (provider)         (algorithm)   Mode  Cnt     Score     Error  Units
-AesBenchmarks.decrypt    SunJCE     AES/CBC/NoPadding  thrpt   10  4945.068 ±  36.245  ops/s
-AesBenchmarks.decrypt    SunJCE  AES/CBC/PKCS5Padding  thrpt   10  3288.993 ±   6.799  ops/s
-AesBenchmarks.decrypt    SunJCE     AES/CTR/NoPadding  thrpt   10  3669.062 ±   8.769  ops/s
-AesBenchmarks.decrypt    SunJCE     AES/ECB/NoPadding  thrpt   10  2106.711 ± 207.237  ops/s
-AesBenchmarks.decrypt    SunJCE  AES/ECB/PKCS5Padding  thrpt   10  1675.592 ±   6.059  ops/s
-AesBenchmarks.decrypt    SunJCE     AES/GCM/NoPadding  thrpt   10  2097.539 ±   6.509  ops/s
-AesBenchmarks.decrypt        BC     AES/CBC/NoPadding  thrpt   10   135.209 ±   0.357  ops/s
-AesBenchmarks.decrypt        BC  AES/CBC/PKCS5Padding  thrpt   10   133.502 ±   0.346  ops/s
-AesBenchmarks.decrypt        BC     AES/CTR/NoPadding  thrpt   10   121.888 ±   0.133  ops/s
-AesBenchmarks.decrypt        BC     AES/ECB/NoPadding  thrpt   10   159.524 ±   0.346  ops/s
-AesBenchmarks.decrypt        BC  AES/ECB/PKCS5Padding  thrpt   10   157.262 ±   0.394  ops/s
-AesBenchmarks.decrypt        BC     AES/GCM/NoPadding  thrpt   10    77.039 ±   9.260  ops/s
-AesBenchmarks.encrypt    SunJCE     AES/CBC/NoPadding  thrpt   10  1081.170 ±   0.676  ops/s
-AesBenchmarks.encrypt    SunJCE  AES/CBC/PKCS5Padding  thrpt   10   945.588 ±   1.777  ops/s
-AesBenchmarks.encrypt    SunJCE     AES/CTR/NoPadding  thrpt   10  3656.661 ±   7.697  ops/s
-AesBenchmarks.encrypt    SunJCE     AES/ECB/NoPadding  thrpt   10  2088.763 ± 179.104  ops/s
-AesBenchmarks.encrypt    SunJCE  AES/ECB/PKCS5Padding  thrpt   10  1677.775 ±   5.297  ops/s
-AesBenchmarks.encrypt    SunJCE     AES/GCM/NoPadding  thrpt   10  2028.363 ±   3.795  ops/s
-AesBenchmarks.encrypt        BC     AES/CBC/NoPadding  thrpt   10   126.509 ±   0.242  ops/s
-AesBenchmarks.encrypt        BC  AES/CBC/PKCS5Padding  thrpt   10   126.669 ±   0.498  ops/s
-AesBenchmarks.encrypt        BC     AES/CTR/NoPadding  thrpt   10   122.059 ±   0.240  ops/s
-AesBenchmarks.encrypt        BC     AES/ECB/NoPadding  thrpt   10   147.029 ±   0.320  ops/s
-AesBenchmarks.encrypt        BC  AES/ECB/PKCS5Padding  thrpt   10   147.056 ±   0.236  ops/s
-AesBenchmarks.encrypt        BC     AES/GCM/NoPadding  thrpt   10    87.950 ±   0.210  ops/s
-DigestBenchmarks.digest     SUN                 SHA-1  thrpt   10  1641.550 ±   0.935  ops/s
-DigestBenchmarks.digest      BC                 SHA-1  thrpt   10   225.557 ±   1.070  ops/s
-DigestBenchmarks.digest     SUN               SHA-224  thrpt   10  1540.722 ±   0.483  ops/s
-DigestBenchmarks.digest      BC               SHA-224  thrpt   10   147.484 ±   0.122  ops/s
-DigestBenchmarks.digest     SUN               SHA-256  thrpt   10  1539.820 ±   0.450  ops/s
-DigestBenchmarks.digest      BC               SHA-256  thrpt   10   158.315 ±   0.208  ops/s
-DigestBenchmarks.digest     SUN               SHA-384  thrpt   10   587.829 ±   0.356  ops/s
-DigestBenchmarks.digest      BC               SHA-384  thrpt   10   249.688 ±   0.181  ops/s
-DigestBenchmarks.digest     SUN           SHA-512/224  thrpt   10   587.000 ±   0.990  ops/s
-DigestBenchmarks.digest      BC           SHA-512/224  thrpt   10   249.684 ±   0.317  ops/s
-DigestBenchmarks.digest     SUN           SHA-512/256  thrpt   10   586.348 ±   4.629  ops/s
-DigestBenchmarks.digest      BC           SHA-512/256  thrpt   10   249.355 ±   1.263  ops/s
-DigestBenchmarks.digest     SUN              SHA3-224  thrpt   10   198.973 ±   3.495  ops/s
-DigestBenchmarks.digest      BC              SHA3-224  thrpt   10    76.385 ±   3.988  ops/s
-DigestBenchmarks.digest     SUN              SHA3-256  thrpt   10   190.866 ±   0.499  ops/s
-DigestBenchmarks.digest      BC              SHA3-256  thrpt   10    67.949 ±   1.027  ops/s
-DigestBenchmarks.digest     SUN              SHA3-384  thrpt   10   146.831 ±   2.595  ops/s
-DigestBenchmarks.digest      BC              SHA3-384  thrpt   10    53.032 ±   0.574  ops/s
-DigestBenchmarks.digest     SUN              SHA3-512  thrpt   10   103.850 ±   0.074  ops/s
-DigestBenchmarks.digest      BC              SHA3-512  thrpt   10    40.347 ±   0.694  ops/s
-MacBenchmarks.mac        SunJCE              HmacSHA1  thrpt   10  1640.634 ±   0.403  ops/s
-MacBenchmarks.mac            BC              HmacSHA1  thrpt   10   233.637 ±   1.064  ops/s
-MacBenchmarks.mac        SunJCE            HmacSHA224  thrpt   10  1539.140 ±   0.319  ops/s
-MacBenchmarks.mac            BC            HmacSHA224  thrpt   10   148.339 ±   0.134  ops/s
-MacBenchmarks.mac        SunJCE            HmacSHA256  thrpt   10  1539.565 ±   1.585  ops/s
-MacBenchmarks.mac            BC            HmacSHA256  thrpt   10   159.891 ±   0.114  ops/s
-MacBenchmarks.mac        SunJCE            HmacSHA384  thrpt   10   587.292 ±   0.666  ops/s
-MacBenchmarks.mac            BC            HmacSHA384  thrpt   10   249.132 ±   0.407  ops/s
-MacBenchmarks.mac        SunJCE        HmacSHA512/224  thrpt   10   587.104 ±   0.522  ops/s
-MacBenchmarks.mac            BC        HmacSHA512/224  thrpt   10   249.320 ±   0.489  ops/s
-MacBenchmarks.mac        SunJCE        HmacSHA512/256  thrpt   10   586.748 ±   0.784  ops/s
-MacBenchmarks.mac            BC        HmacSHA512/256  thrpt   10   249.549 ±   0.227  ops/s
-MacBenchmarks.mac        SunJCE          HmacSHA3-224  thrpt   10   200.448 ±   0.201  ops/s
-MacBenchmarks.mac            BC          HmacSHA3-224  thrpt   10    79.237 ±   0.287  ops/s
-MacBenchmarks.mac        SunJCE          HmacSHA3-256  thrpt   10   190.901 ±   0.353  ops/s
-MacBenchmarks.mac            BC          HmacSHA3-256  thrpt   10    75.176 ±   0.646  ops/s
-MacBenchmarks.mac        SunJCE          HmacSHA3-384  thrpt   10   148.079 ±   0.353  ops/s
-MacBenchmarks.mac            BC          HmacSHA3-384  thrpt   10    56.927 ±   0.363  ops/s
-MacBenchmarks.mac        SunJCE          HmacSHA3-512  thrpt   10   103.694 ±   0.444  ops/s
-MacBenchmarks.mac            BC          HmacSHA3-512  thrpt   10    40.578 ±   0.124  ops/s
+# AES Encryption
+Benchmark              (provider)      (transformation)   Mode  Cnt     Score     Error  Units
+AesBenchmarks.encrypt      SunJCE     AES/CBC/NoPadding  thrpt   10  1078.157 ±   2.560  ops/s
+AesBenchmarks.encrypt      SunJCE  AES/CBC/PKCS5Padding  thrpt   10   942.953 ±   0.861  ops/s
+AesBenchmarks.encrypt      SunJCE     AES/CTR/NoPadding  thrpt   10  3643.799 ±  17.162  ops/s
+AesBenchmarks.encrypt      SunJCE     AES/ECB/NoPadding  thrpt   10  2061.362 ± 189.129  ops/s
+AesBenchmarks.encrypt      SunJCE  AES/ECB/PKCS5Padding  thrpt   10  1651.741 ±  26.210  ops/s
+AesBenchmarks.encrypt      SunJCE     AES/GCM/NoPadding  thrpt   10  2024.267 ±   4.121  ops/s
+AesBenchmarks.encrypt          BC     AES/CBC/NoPadding  thrpt   10   126.405 ±   0.202  ops/s
+AesBenchmarks.encrypt          BC  AES/CBC/PKCS5Padding  thrpt   10   126.810 ±   0.225  ops/s
+AesBenchmarks.encrypt          BC     AES/CTR/NoPadding  thrpt   10   122.065 ±   0.426  ops/s
+AesBenchmarks.encrypt          BC     AES/ECB/NoPadding  thrpt   10   146.514 ±   1.134  ops/s
+AesBenchmarks.encrypt          BC  AES/ECB/PKCS5Padding  thrpt   10   146.879 ±   0.391  ops/s
+AesBenchmarks.encrypt          BC     AES/GCM/NoPadding  thrpt   10    88.161 ±   0.239  ops/s
+
+# AES Decryption
+Benchmark              (provider)      (transformation)   Mode  Cnt     Score     Error  Units
+AesBenchmarks.decrypt      SunJCE     AES/CBC/NoPadding  thrpt   10  4890.997 ±  25.511  ops/s
+AesBenchmarks.decrypt      SunJCE  AES/CBC/PKCS5Padding  thrpt   10  3280.387 ±   9.410  ops/s
+AesBenchmarks.decrypt      SunJCE     AES/CTR/NoPadding  thrpt   10  3645.572 ±   9.471  ops/s
+AesBenchmarks.decrypt      SunJCE     AES/ECB/NoPadding  thrpt   10  2075.918 ± 213.507  ops/s
+AesBenchmarks.decrypt      SunJCE  AES/ECB/PKCS5Padding  thrpt   10  1614.964 ±  35.569  ops/s
+AesBenchmarks.decrypt      SunJCE     AES/GCM/NoPadding  thrpt   10  2083.330 ±   7.184  ops/s
+AesBenchmarks.decrypt          BC     AES/CBC/NoPadding  thrpt   10   135.384 ±   0.259  ops/s
+AesBenchmarks.decrypt          BC  AES/CBC/PKCS5Padding  thrpt   10   133.024 ±   0.550  ops/s
+AesBenchmarks.decrypt          BC     AES/CTR/NoPadding  thrpt   10   121.898 ±   0.192  ops/s
+AesBenchmarks.decrypt          BC     AES/ECB/NoPadding  thrpt   10   159.483 ±   0.295  ops/s
+AesBenchmarks.decrypt          BC  AES/ECB/PKCS5Padding  thrpt   10   157.296 ±   0.491  ops/s
+AesBenchmarks.decrypt          BC     AES/GCM/NoPadding  thrpt   10    66.974 ±   2.362  ops/s
+
+# ChaCha20 Decryption
+Benchmark                         (algorithm)  (provider)   Mode  Cnt    Score   Error  Units
+ChaCha20Benchmarks.decrypt           ChaCha20      SunJCE  thrpt   10  357.844 ± 0.838  ops/s
+ChaCha20Benchmarks.decrypt           ChaCha20          BC  thrpt   10  153.877 ± 0.254  ops/s
+ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305      SunJCE  thrpt   10  220.484 ± 3.285  ops/s
+ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305          BC  thrpt   10  101.940 ± 0.517  ops/s
+
+# ChaCha20 Encryption
+Benchmark                         (algorithm)  (provider)   Mode  Cnt    Score   Error  Units
+ChaCha20Benchmarks.encrypt           ChaCha20      SunJCE  thrpt   10  364.264 ± 8.864  ops/s
+ChaCha20Benchmarks.encrypt           ChaCha20          BC  thrpt   10  156.046 ± 0.434  ops/s
+ChaCha20Benchmarks.encrypt  ChaCha20-Poly1305      SunJCE  thrpt   10  219.863 ± 0.309  ops/s
+ChaCha20Benchmarks.encrypt  ChaCha20-Poly1305          BC  thrpt   10  117.792 ± 0.713  ops/s
+
+# Message Digest
+Benchmark                (algorithm)  (provider)   Mode  Cnt     Score    Error  Units
+DigestBenchmarks.digest        SHA-1         SUN  thrpt   10  1643.938 ±  0.361  ops/s
+DigestBenchmarks.digest        SHA-1          BC  thrpt   10   226.004 ±  0.331  ops/s
+DigestBenchmarks.digest      SHA-224         SUN  thrpt   10  1541.202 ±  1.078  ops/s
+DigestBenchmarks.digest      SHA-224          BC  thrpt   10   147.569 ±  0.058  ops/s
+DigestBenchmarks.digest      SHA-256         SUN  thrpt   10  1541.739 ±  0.931  ops/s
+DigestBenchmarks.digest      SHA-256          BC  thrpt   10   158.592 ±  0.191  ops/s
+DigestBenchmarks.digest      SHA-384         SUN  thrpt   10   587.543 ±  0.681  ops/s
+DigestBenchmarks.digest      SHA-384          BC  thrpt   10   248.183 ±  3.542  ops/s
+DigestBenchmarks.digest  SHA-512/224         SUN  thrpt   10   587.107 ±  0.693  ops/s
+DigestBenchmarks.digest  SHA-512/224          BC  thrpt   10   249.732 ±  0.252  ops/s
+DigestBenchmarks.digest  SHA-512/256         SUN  thrpt   10   580.825 ± 13.026  ops/s
+DigestBenchmarks.digest  SHA-512/256          BC  thrpt   10   249.766 ±  0.214  ops/s
+DigestBenchmarks.digest     SHA3-224         SUN  thrpt   10   200.677 ±  0.457  ops/s
+DigestBenchmarks.digest     SHA3-224          BC  thrpt   10    75.401 ±  4.765  ops/s
+DigestBenchmarks.digest     SHA3-256         SUN  thrpt   10   190.731 ±  0.529  ops/s
+DigestBenchmarks.digest     SHA3-256          BC  thrpt   10    71.990 ±  4.330  ops/s
+DigestBenchmarks.digest     SHA3-384         SUN  thrpt   10   147.952 ±  0.330  ops/s
+DigestBenchmarks.digest     SHA3-384          BC  thrpt   10    52.857 ±  0.976  ops/s
+DigestBenchmarks.digest     SHA3-512         SUN  thrpt   10   103.757 ±  0.265  ops/s
+DigestBenchmarks.digest     SHA3-512          BC  thrpt   10    36.807 ±  0.392  ops/s
+
+# Message Authentication Code
+Benchmark             (algorithm)  (provider)   Mode  Cnt     Score   Error  Units
+MacBenchmarks.mac        HmacSHA1      SunJCE  thrpt   10  1642.145 ± 0.360  ops/s
+MacBenchmarks.mac        HmacSHA1          BC  thrpt   10   234.092 ± 0.216  ops/s
+MacBenchmarks.mac      HmacSHA224      SunJCE  thrpt   10  1539.230 ± 0.474  ops/s
+MacBenchmarks.mac      HmacSHA224          BC  thrpt   10   148.309 ± 0.146  ops/s
+MacBenchmarks.mac      HmacSHA256      SunJCE  thrpt   10  1540.273 ± 0.304  ops/s
+MacBenchmarks.mac      HmacSHA256          BC  thrpt   10   159.942 ± 0.128  ops/s
+MacBenchmarks.mac      HmacSHA384      SunJCE  thrpt   10   587.072 ± 1.111  ops/s
+MacBenchmarks.mac      HmacSHA384          BC  thrpt   10   249.721 ± 0.244  ops/s
+MacBenchmarks.mac  HmacSHA512/224      SunJCE  thrpt   10   587.166 ± 0.854  ops/s
+MacBenchmarks.mac  HmacSHA512/224          BC  thrpt   10   249.612 ± 0.326  ops/s
+MacBenchmarks.mac  HmacSHA512/256      SunJCE  thrpt   10   586.856 ± 0.532  ops/s
+MacBenchmarks.mac  HmacSHA512/256          BC  thrpt   10   249.530 ± 0.289  ops/s
+MacBenchmarks.mac    HmacSHA3-224      SunJCE  thrpt   10   200.483 ± 0.349  ops/s
+MacBenchmarks.mac    HmacSHA3-224          BC  thrpt   10    76.576 ± 6.444  ops/s
+MacBenchmarks.mac    HmacSHA3-256      SunJCE  thrpt   10   190.963 ± 0.422  ops/s
+MacBenchmarks.mac    HmacSHA3-256          BC  thrpt   10    71.412 ± 4.237  ops/s
+MacBenchmarks.mac    HmacSHA3-384      SunJCE  thrpt   10   148.136 ± 0.103  ops/s
+MacBenchmarks.mac    HmacSHA3-384          BC  thrpt   10    53.200 ± 0.210  ops/s
+MacBenchmarks.mac    HmacSHA3-512      SunJCE  thrpt   10   103.777 ± 0.205  ops/s
+MacBenchmarks.mac    HmacSHA3-512          BC  thrpt   10    38.519 ± 2.262  ops/s
 ```
