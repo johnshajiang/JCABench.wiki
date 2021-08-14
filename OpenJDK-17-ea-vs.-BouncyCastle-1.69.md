@@ -101,4 +101,17 @@ MacBenchmarks.mac    HmacSHA3-384      SunJCE  thrpt   10   148.136 ± 0.103  op
 MacBenchmarks.mac    HmacSHA3-384          BC  thrpt   10    53.200 ± 0.210  ops/s
 MacBenchmarks.mac    HmacSHA3-512      SunJCE  thrpt   10   103.777 ± 0.205  ops/s
 MacBenchmarks.mac    HmacSHA3-512          BC  thrpt   10    38.519 ± 2.262  ops/s
+
+# Key Pair Generation
+Benchmark                          (algorithm)  (provider)   Mode  Cnt      Score     Error  Units
+KeyPairGenBenchmarks.keyPairGen  DiffieHellman         JDK  thrpt   10    473.257 ±   3.919  ops/s
+KeyPairGenBenchmarks.keyPairGen  DiffieHellman          BC  thrpt   10    967.493 ±   1.768  ops/s
+KeyPairGenBenchmarks.keyPairGen             EC         JDK  thrpt   10   1500.782 ±  13.323  ops/s
+KeyPairGenBenchmarks.keyPairGen             EC          BC  thrpt   10   6522.141 ± 291.502  ops/s
+KeyPairGenBenchmarks.keyPairGen          EdDSA         JDK  thrpt   10   2329.036 ±   4.913  ops/s
+KeyPairGenBenchmarks.keyPairGen          EdDSA          BC  thrpt   10  14763.788 ± 101.935  ops/s
+KeyPairGenBenchmarks.keyPairGen            RSA         JDK  thrpt   10      7.675 ±   0.507  ops/s
+KeyPairGenBenchmarks.keyPairGen            RSA          BC  thrpt   10      4.643 ±   1.028  ops/s
+KeyPairGenBenchmarks.keyPairGen     RSASSA-PSS         JDK  thrpt   10      7.858 ±   0.706  ops/s
+KeyPairGenBenchmarks.keyPairGen     RSASSA-PSS          BC  thrpt   10      4.717 ±   0.742  ops/s
 ```
