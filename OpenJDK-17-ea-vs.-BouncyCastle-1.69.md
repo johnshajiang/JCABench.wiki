@@ -114,4 +114,13 @@ KeyPairGenBenchmarks.keyPairGen            RSA         JDK  thrpt   10      7.67
 KeyPairGenBenchmarks.keyPairGen            RSA          BC  thrpt   10      4.643 ±   1.028  ops/s
 KeyPairGenBenchmarks.keyPairGen     RSASSA-PSS         JDK  thrpt   10      7.858 ±   0.706  ops/s
 KeyPairGenBenchmarks.keyPairGen     RSASSA-PSS          BC  thrpt   10      4.717 ±   0.742  ops/s
+
+# Key Exchange
+Benchmark              (algorithm)  (provider)   Mode  Cnt     Score     Error  Units
+KeyExBenchmarks.keyEx           DH         JDK  thrpt   10   524.828 ±   2.810  ops/s
+KeyExBenchmarks.keyEx           DH          BC  thrpt   10   518.015 ±   2.339  ops/s
+KeyExBenchmarks.keyEx         ECDH         JDK  thrpt   10   799.940 ±   1.282  ops/s
+KeyExBenchmarks.keyEx         ECDH          BC  thrpt   10  4252.455 ±  30.119  ops/s
+KeyExBenchmarks.keyEx          XDH         JDK  thrpt   10  5321.563 ±  96.341  ops/s
+KeyExBenchmarks.keyEx          XDH          BC  thrpt   10  9469.071 ± 130.057  ops/s
 ```
