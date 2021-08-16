@@ -123,4 +123,39 @@ KeyExBenchmarks.keyEx         ECDH         JDK  thrpt   10   799.940 ±   1.282 
 KeyExBenchmarks.keyEx         ECDH          BC  thrpt   10  4252.455 ±  30.119  ops/s
 KeyExBenchmarks.keyEx          XDH         JDK  thrpt   10  5321.563 ±  96.341  ops/s
 KeyExBenchmarks.keyEx          XDH          BC  thrpt   10  9469.071 ± 130.057  ops/s
+
+# Signature
+Benchmark                         (algorithm)  (product)   Mode  Cnt     Score    Error  Units
+SignatureBenchmarks.sign        SHA1withECDSA        JDK  thrpt   10   734.051 ?  5.627  ops/s
+SignatureBenchmarks.sign        SHA1withECDSA         BC  thrpt   10   220.609 ?  1.992  ops/s
+SignatureBenchmarks.sign      SHA256withECDSA        JDK  thrpt   10   714.690 ?  6.635  ops/s
+SignatureBenchmarks.sign      SHA256withECDSA         BC  thrpt   10   154.009 ?  0.545  ops/s
+SignatureBenchmarks.sign    SHA3-256withECDSA        JDK  thrpt   10   163.694 ?  0.988  ops/s
+SignatureBenchmarks.sign    SHA3-256withECDSA         BC  thrpt   10    67.824 ?  1.356  ops/s
+SignatureBenchmarks.sign                EdDSA        JDK  thrpt   10   221.688 ?  0.757  ops/s
+SignatureBenchmarks.sign                EdDSA         BC  thrpt   10   119.782 ?  0.874  ops/s
+SignatureBenchmarks.sign          SHA1withRSA        JDK  thrpt   10   549.960 ?  0.551  ops/s
+SignatureBenchmarks.sign          SHA1withRSA         BC  thrpt   10   167.218 ?  0.715  ops/s
+SignatureBenchmarks.sign        SHA256withRSA        JDK  thrpt   10   541.268 ?  2.356  ops/s
+SignatureBenchmarks.sign        SHA256withRSA         BC  thrpt   10   125.321 ?  0.315  ops/s
+SignatureBenchmarks.sign      SHA3-256withRSA        JDK  thrpt   10   152.907 ?  0.563  ops/s
+SignatureBenchmarks.sign      SHA3-256withRSA         BC  thrpt   10    63.280 ?  4.092  ops/s
+SignatureBenchmarks.sign           RSASSA-PSS        JDK  thrpt   10   532.439 ?  4.141  ops/s
+SignatureBenchmarks.sign           RSASSA-PSS         BC  thrpt   10   123.519 ?  1.273  ops/s
+SignatureBenchmarks.verify      SHA1withECDSA        JDK  thrpt   10   493.302 ? 21.132  ops/s
+SignatureBenchmarks.verify      SHA1withECDSA         BC  thrpt   10   225.162 ?  1.086  ops/s
+SignatureBenchmarks.verify    SHA256withECDSA        JDK  thrpt   10   497.698 ?  1.822  ops/s
+SignatureBenchmarks.verify    SHA256withECDSA         BC  thrpt   10   153.867 ?  1.115  ops/s
+SignatureBenchmarks.verify  SHA3-256withECDSA        JDK  thrpt   10   149.788 ?  0.861  ops/s
+SignatureBenchmarks.verify  SHA3-256withECDSA         BC  thrpt   10    69.890 ?  3.383  ops/s
+SignatureBenchmarks.verify              EdDSA        JDK  thrpt   10   364.883 ?  1.747  ops/s
+SignatureBenchmarks.verify              EdDSA         BC  thrpt   10   225.336 ?  1.446  ops/s
+SignatureBenchmarks.verify        SHA1withRSA        JDK  thrpt   10  1499.391 ?  5.774  ops/s
+SignatureBenchmarks.verify        SHA1withRSA         BC  thrpt   10   227.726 ?  1.164  ops/s
+SignatureBenchmarks.verify      SHA256withRSA        JDK  thrpt   10  1407.243 ?  7.592  ops/s
+SignatureBenchmarks.verify      SHA256withRSA         BC  thrpt   10   153.599 ?  1.122  ops/s
+SignatureBenchmarks.verify    SHA3-256withRSA        JDK  thrpt   10   184.761 ?  0.975  ops/s
+SignatureBenchmarks.verify    SHA3-256withRSA         BC  thrpt   10    67.712 ?  0.509  ops/s
+SignatureBenchmarks.verify         RSASSA-PSS        JDK  thrpt   10  1415.009 ?  8.502  ops/s
+SignatureBenchmarks.verify         RSASSA-PSS         BC  thrpt   10   153.485 ?  0.880  ops/s
 ```
