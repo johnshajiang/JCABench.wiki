@@ -12,152 +12,139 @@
 # Threads: 1 thread, will synchronize iterations
 # Benchmark mode: Throughput, ops/time
 
-# AES - Encryption
-Benchmark              (provider)      (transformation)   Mode  Cnt     Score     Error  Units
-AesBenchmarks.encrypt         JDK     AES/CBC/NoPadding  thrpt   10  1068.228 ±   2.654  ops/s
-AesBenchmarks.encrypt         JDK  AES/CBC/PKCS5Padding  thrpt   10   931.091 ±   6.027  ops/s
-AesBenchmarks.encrypt         JDK     AES/CTR/NoPadding  thrpt   10  3584.561 ±   9.003  ops/s
-AesBenchmarks.encrypt         JDK     AES/ECB/NoPadding  thrpt   10  2026.439 ± 188.979  ops/s
-AesBenchmarks.encrypt         JDK  AES/ECB/PKCS5Padding  thrpt   10  1635.712 ±  18.736  ops/s
-AesBenchmarks.encrypt         JDK     AES/GCM/NoPadding  thrpt   10  1992.905 ±   4.380  ops/s
-AesBenchmarks.encrypt          BC     AES/CBC/NoPadding  thrpt   10   113.100 ±  18.360  ops/s
-AesBenchmarks.encrypt          BC  AES/CBC/PKCS5Padding  thrpt   10   121.079 ±   6.224  ops/s
-AesBenchmarks.encrypt          BC     AES/CTR/NoPadding  thrpt   10   120.497 ±   0.621  ops/s
-AesBenchmarks.encrypt          BC     AES/ECB/NoPadding  thrpt   10   144.503 ±   1.050  ops/s
-AesBenchmarks.encrypt          BC  AES/ECB/PKCS5Padding  thrpt   10   144.557 ±   0.477  ops/s
-AesBenchmarks.encrypt          BC     AES/GCM/NoPadding  thrpt   10    86.394 ±   0.746  ops/s
+Benchmark                 (product)      (transformation)   Mode  Cnt     Score     Error  Units
+CipherBenchmarks.encrypt        JDK     AES/CBC/NoPadding  thrpt   10  1046.432 ± 108.471  ops/s
+CipherBenchmarks.encrypt        JDK  AES/CBC/PKCS5Padding  thrpt   10   929.322 ±  67.566  ops/s
+CipherBenchmarks.encrypt        JDK     AES/CTR/NoPadding  thrpt   10  3647.718 ±   6.711  ops/s
+CipherBenchmarks.encrypt        JDK     AES/ECB/NoPadding  thrpt   10  2072.889 ± 188.716  ops/s
+CipherBenchmarks.encrypt        JDK  AES/ECB/PKCS5Padding  thrpt   10  1659.708 ±   4.619  ops/s
+CipherBenchmarks.encrypt        JDK     AES/GCM/NoPadding  thrpt   10  2090.169 ±   3.907  ops/s
+CipherBenchmarks.encrypt        JDK              ChaCha20  thrpt   10   359.184 ±   0.273  ops/s
+CipherBenchmarks.encrypt        JDK     ChaCha20-Poly1305  thrpt   10   219.916 ±   0.346  ops/s
+CipherBenchmarks.encrypt         BC     AES/CBC/NoPadding  thrpt   10   126.589 ±   0.299  ops/s
+CipherBenchmarks.encrypt         BC  AES/CBC/PKCS5Padding  thrpt   10   126.739 ±   0.367  ops/s
+CipherBenchmarks.encrypt         BC     AES/CTR/NoPadding  thrpt   10   121.541 ±   0.283  ops/s
+CipherBenchmarks.encrypt         BC     AES/ECB/NoPadding  thrpt   10   146.946 ±   0.283  ops/s
+CipherBenchmarks.encrypt         BC  AES/ECB/PKCS5Padding  thrpt   10   146.695 ±   0.322  ops/s
+CipherBenchmarks.encrypt         BC     AES/GCM/NoPadding  thrpt   10    87.718 ±   2.356  ops/s
+CipherBenchmarks.encrypt         BC              ChaCha20  thrpt   10   157.326 ±   1.382  ops/s
+CipherBenchmarks.encrypt         BC     ChaCha20-Poly1305  thrpt   10   118.508 ±   0.557  ops/s
 
-# AES - Decryption
-Benchmark              (provider)      (transformation)   Mode  Cnt     Score     Error  Units
-AesBenchmarks.decrypt         JDK     AES/CBC/NoPadding  thrpt   10  4733.504 ±  27.353  ops/s
-AesBenchmarks.decrypt         JDK  AES/CBC/PKCS5Padding  thrpt   10  3153.042 ±  19.805  ops/s
-AesBenchmarks.decrypt         JDK     AES/CTR/NoPadding  thrpt   10  3574.053 ±  15.568  ops/s
-AesBenchmarks.decrypt         JDK     AES/ECB/NoPadding  thrpt   10  2022.050 ± 209.012  ops/s
-AesBenchmarks.decrypt         JDK  AES/ECB/PKCS5Padding  thrpt   10  1621.921 ±  37.780  ops/s
-AesBenchmarks.decrypt         JDK     AES/GCM/NoPadding  thrpt   10  2049.644 ±  16.618  ops/s
-AesBenchmarks.decrypt          BC     AES/CBC/NoPadding  thrpt   10   133.228 ±   0.407  ops/s
-AesBenchmarks.decrypt          BC  AES/CBC/PKCS5Padding  thrpt   10   130.861 ±   1.478  ops/s
-AesBenchmarks.decrypt          BC     AES/CTR/NoPadding  thrpt   10   119.916 ±   0.649  ops/s
-AesBenchmarks.decrypt          BC     AES/ECB/NoPadding  thrpt   10   156.945 ±   0.469  ops/s
-AesBenchmarks.decrypt          BC  AES/ECB/PKCS5Padding  thrpt   10   154.404 ±   0.776  ops/s
-AesBenchmarks.decrypt          BC     AES/GCM/NoPadding  thrpt   10    74.644 ±  10.531  ops/s
+Benchmark                 (product)      (transformation)   Mode  Cnt     Score     Error  Units
+CipherBenchmarks.decrypt        JDK     AES/CBC/NoPadding  thrpt   10  4774.100 ±  55.859  ops/s
+CipherBenchmarks.decrypt        JDK  AES/CBC/PKCS5Padding  thrpt   10  3201.585 ±  74.293  ops/s
+CipherBenchmarks.decrypt        JDK     AES/CTR/NoPadding  thrpt   10  3590.212 ±  33.905  ops/s
+CipherBenchmarks.decrypt        JDK     AES/ECB/NoPadding  thrpt   10  1931.083 ±  39.350  ops/s
+CipherBenchmarks.decrypt        JDK  AES/ECB/PKCS5Padding  thrpt   10  1601.369 ±  20.709  ops/s
+CipherBenchmarks.decrypt        JDK     AES/GCM/NoPadding  thrpt   10  2068.764 ±  11.655  ops/s
+CipherBenchmarks.decrypt        JDK              ChaCha20  thrpt   10   363.543 ±  10.042  ops/s
+CipherBenchmarks.decrypt        JDK     ChaCha20-Poly1305  thrpt   10   219.278 ±   3.015  ops/s
+CipherBenchmarks.decrypt         BC     AES/CBC/NoPadding  thrpt   10   134.758 ±   0.387  ops/s
+CipherBenchmarks.decrypt         BC  AES/CBC/PKCS5Padding  thrpt   10   132.933 ±   0.753  ops/s
+CipherBenchmarks.decrypt         BC     AES/CTR/NoPadding  thrpt   10   121.696 ±   0.298  ops/s
+CipherBenchmarks.decrypt         BC     AES/ECB/NoPadding  thrpt   10   158.990 ±   0.703  ops/s
+CipherBenchmarks.decrypt         BC  AES/ECB/PKCS5Padding  thrpt   10   156.712 ±   0.431  ops/s
+CipherBenchmarks.decrypt         BC     AES/GCM/NoPadding  thrpt   10    70.528 ±   2.859  ops/s
+CipherBenchmarks.decrypt         BC              ChaCha20  thrpt   10   153.886 ±   0.184  ops/s
+CipherBenchmarks.decrypt         BC     ChaCha20-Poly1305  thrpt   10    99.776 ±   0.741  ops/s
 
-# ChaCha20 - Encryption
-Benchmark                         (algorithm)  (provider)   Mode  Cnt    Score   Error  Units
-ChaCha20Benchmarks.encrypt           ChaCha20         JDK  thrpt   10  353.598 ± 0.739  ops/s
-ChaCha20Benchmarks.encrypt           ChaCha20          BC  thrpt   10  154.990 ± 1.535  ops/s
-ChaCha20Benchmarks.encrypt  ChaCha20-Poly1305         JDK  thrpt   10  216.369 ± 1.320  ops/s
-ChaCha20Benchmarks.encrypt  ChaCha20-Poly1305          BC  thrpt   10  115.908 ± 0.771  ops/s
+Benchmark                        (algorithm)  (product)   Mode  Cnt      Score     Error  Units
+KeyPairGenBenchmarks.keyPairGen           DH        JDK  thrpt   10    472.922 ±   6.291  ops/s
+KeyPairGenBenchmarks.keyPairGen           DH         BC  thrpt   10    972.611 ±   1.523  ops/s
+KeyPairGenBenchmarks.keyPairGen           EC        JDK  thrpt   10   1503.564 ±   2.160  ops/s
+KeyPairGenBenchmarks.keyPairGen           EC         BC  thrpt   10   6733.545 ±  17.291  ops/s
+KeyPairGenBenchmarks.keyPairGen        EdDSA        JDK  thrpt   10   2330.463 ±  11.016  ops/s
+KeyPairGenBenchmarks.keyPairGen        EdDSA         BC  thrpt   10  14893.867 ± 119.458  ops/s
+KeyPairGenBenchmarks.keyPairGen          RSA        JDK  thrpt   10      7.768 ±   1.051  ops/s
+KeyPairGenBenchmarks.keyPairGen          RSA         BC  thrpt   10      4.912 ±   0.558  ops/s
+KeyPairGenBenchmarks.keyPairGen   RSASSA-PSS        JDK  thrpt   10      7.535 ±   0.629  ops/s
+KeyPairGenBenchmarks.keyPairGen   RSASSA-PSS         BC  thrpt   10      4.939 ±   0.868  ops/s
 
-# ChaCha20 - Decryption
-Benchmark                         (algorithm)  (provider)   Mode  Cnt    Score   Error  Units
-ChaCha20Benchmarks.decrypt           ChaCha20         JDK  thrpt   10  352.760 ± 1.419  ops/s
-ChaCha20Benchmarks.decrypt           ChaCha20          BC  thrpt   10  151.825 ± 0.196  ops/s
-ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305         JDK  thrpt   10  214.975 ± 0.653  ops/s
-ChaCha20Benchmarks.decrypt  ChaCha20-Poly1305          BC  thrpt   10   97.491 ± 1.243  ops/s
-
-# Key Pair Generation
-Benchmark                        (algorithm)  (provider)   Mode  Cnt      Score     Error  Units
-KeyPairGenBenchmarks.keyPairGen           DH         JDK  thrpt   10    466.065 ±   1.343  ops/s
-KeyPairGenBenchmarks.keyPairGen           DH          BC  thrpt   10    955.053 ±   2.511  ops/s
-KeyPairGenBenchmarks.keyPairGen           EC         JDK  thrpt   10   1482.415 ±   1.623  ops/s
-KeyPairGenBenchmarks.keyPairGen           EC          BC  thrpt   10   6499.713 ±  47.077  ops/s
-KeyPairGenBenchmarks.keyPairGen        EdDSA         JDK  thrpt   10   2287.258 ±  21.183  ops/s
-KeyPairGenBenchmarks.keyPairGen        EdDSA          BC  thrpt   10  14721.341 ± 105.854  ops/s
-KeyPairGenBenchmarks.keyPairGen          RSA         JDK  thrpt   10      7.890 ±   0.511  ops/s
-KeyPairGenBenchmarks.keyPairGen          RSA          BC  thrpt   10      4.578 ±   0.498  ops/s
-KeyPairGenBenchmarks.keyPairGen   RSASSA-PSS         JDK  thrpt   10      7.747 ±   0.667  ops/s
-KeyPairGenBenchmarks.keyPairGen   RSASSA-PSS          BC  thrpt   10      4.663 ±   0.819  ops/s
-
-# Key Exchange
 Benchmark              (algorithm)  (product)   Mode  Cnt     Score     Error  Units
-KeyExBenchmarks.keyEx           DH        JDK  thrpt   10   511.325 ±   7.802  ops/s
-KeyExBenchmarks.keyEx           DH         BC  thrpt   10   504.251 ±   2.117  ops/s
-KeyExBenchmarks.keyEx         ECDH        JDK  thrpt   10   784.503 ±   4.863  ops/s
-KeyExBenchmarks.keyEx         ECDH         BC  thrpt   10  4175.378 ±  43.304  ops/s
-KeyExBenchmarks.keyEx          XDH        JDK  thrpt   10  5044.892 ±  25.212  ops/s
-KeyExBenchmarks.keyEx          XDH         BC  thrpt   10  9365.432 ± 220.854  ops/s
+KeyExBenchmarks.keyEx           DH        JDK  thrpt   10   527.259 ±   0.711  ops/s
+KeyExBenchmarks.keyEx           DH         BC  thrpt   10   519.996 ±   7.219  ops/s
+KeyExBenchmarks.keyEx         ECDH        JDK  thrpt   10   801.887 ±   2.589  ops/s
+KeyExBenchmarks.keyEx         ECDH         BC  thrpt   10  4272.381 ±  79.055  ops/s
+KeyExBenchmarks.keyEx          XDH        JDK  thrpt   10  5285.137 ± 110.829  ops/s
+KeyExBenchmarks.keyEx          XDH         BC  thrpt   10  9499.289 ±  98.295  ops/s
 
-# Message Authentication Code
+Benchmark                (algorithm)  (product)   Mode  Cnt     Score   Error  Units
+DigestBenchmarks.digest        SHA-1        JDK  thrpt   10  1643.108 ± 1.472  ops/s
+DigestBenchmarks.digest        SHA-1         BC  thrpt   10   225.973 ± 0.478  ops/s
+DigestBenchmarks.digest      SHA-224        JDK  thrpt   10  1541.052 ± 0.846  ops/s
+DigestBenchmarks.digest      SHA-224         BC  thrpt   10   147.548 ± 0.206  ops/s
+DigestBenchmarks.digest      SHA-256        JDK  thrpt   10  1541.895 ± 0.477  ops/s
+DigestBenchmarks.digest      SHA-256         BC  thrpt   10   158.605 ± 0.153  ops/s
+DigestBenchmarks.digest      SHA-384        JDK  thrpt   10   588.108 ± 0.245  ops/s
+DigestBenchmarks.digest      SHA-384         BC  thrpt   10   249.951 ± 0.429  ops/s
+DigestBenchmarks.digest  SHA-512/224        JDK  thrpt   10   587.426 ± 0.854  ops/s
+DigestBenchmarks.digest  SHA-512/224         BC  thrpt   10   249.820 ± 0.277  ops/s
+DigestBenchmarks.digest  SHA-512/256        JDK  thrpt   10   588.140 ± 0.527  ops/s
+DigestBenchmarks.digest  SHA-512/256         BC  thrpt   10   249.944 ± 0.127  ops/s
+DigestBenchmarks.digest     SHA3-224        JDK  thrpt   10   200.446 ± 0.353  ops/s
+DigestBenchmarks.digest     SHA3-224         BC  thrpt   10    73.775 ± 0.545  ops/s
+DigestBenchmarks.digest     SHA3-256        JDK  thrpt   10   191.029 ± 0.370  ops/s
+DigestBenchmarks.digest     SHA3-256         BC  thrpt   10    72.441 ± 5.015  ops/s
+DigestBenchmarks.digest     SHA3-384        JDK  thrpt   10   148.202 ± 0.439  ops/s
+DigestBenchmarks.digest     SHA3-384         BC  thrpt   10    57.718 ± 0.553  ops/s
+DigestBenchmarks.digest     SHA3-512        JDK  thrpt   10   103.190 ± 3.193  ops/s
+DigestBenchmarks.digest     SHA3-512         BC  thrpt   10    39.766 ± 0.068  ops/s
+
 Benchmark             (algorithm)  (provider)   Mode  Cnt     Score   Error  Units
-MacBenchmarks.mac        HmacSHA1         JDK  thrpt   10  1615.185 ± 2.090  ops/s
-MacBenchmarks.mac        HmacSHA1          BC  thrpt   10   230.305 ± 0.294  ops/s
-MacBenchmarks.mac      HmacSHA224         JDK  thrpt   10  1513.436 ± 1.932  ops/s
-MacBenchmarks.mac      HmacSHA224          BC  thrpt   10   145.683 ± 0.766  ops/s
-MacBenchmarks.mac      HmacSHA256         JDK  thrpt   10  1513.473 ± 1.290  ops/s
-MacBenchmarks.mac      HmacSHA256          BC  thrpt   10   156.992 ± 0.389  ops/s
-MacBenchmarks.mac      HmacSHA384         JDK  thrpt   10   574.985 ± 3.073  ops/s
-MacBenchmarks.mac      HmacSHA384          BC  thrpt   10   245.188 ± 0.373  ops/s
-MacBenchmarks.mac  HmacSHA512/224         JDK  thrpt   10   576.595 ± 0.731  ops/s
-MacBenchmarks.mac  HmacSHA512/224          BC  thrpt   10   245.258 ± 0.569  ops/s
-MacBenchmarks.mac  HmacSHA512/256         JDK  thrpt   10   575.385 ± 1.370  ops/s
-MacBenchmarks.mac  HmacSHA512/256          BC  thrpt   10   245.050 ± 0.394  ops/s
-MacBenchmarks.mac    HmacSHA3-224         JDK  thrpt   10   196.143 ± 1.036  ops/s
-MacBenchmarks.mac    HmacSHA3-224          BC  thrpt   10    77.278 ± 0.564  ops/s
-MacBenchmarks.mac    HmacSHA3-256         JDK  thrpt   10   186.087 ± 2.454  ops/s
-MacBenchmarks.mac    HmacSHA3-256          BC  thrpt   10    73.621 ± 0.614  ops/s
-MacBenchmarks.mac    HmacSHA3-384         JDK  thrpt   10   145.427 ± 0.323  ops/s
-MacBenchmarks.mac    HmacSHA3-384          BC  thrpt   10    55.822 ± 1.151  ops/s
-MacBenchmarks.mac    HmacSHA3-512         JDK  thrpt   10   101.488 ± 0.269  ops/s
-MacBenchmarks.mac    HmacSHA3-512          BC  thrpt   10    39.223 ± 0.601  ops/s
+MacBenchmarks.mac        HmacSHA1         JDK  thrpt   10  1644.171 ± 1.027  ops/s
+MacBenchmarks.mac        HmacSHA1          BC  thrpt   10   234.135 ± 0.372  ops/s
+MacBenchmarks.mac      HmacSHA224         JDK  thrpt   10  1541.516 ± 0.865  ops/s
+MacBenchmarks.mac      HmacSHA224          BC  thrpt   10   148.509 ± 0.091  ops/s
+MacBenchmarks.mac      HmacSHA256         JDK  thrpt   10  1541.578 ± 0.706  ops/s
+MacBenchmarks.mac      HmacSHA256          BC  thrpt   10   159.946 ± 0.220  ops/s
+MacBenchmarks.mac      HmacSHA384         JDK  thrpt   10   588.322 ± 0.448  ops/s
+MacBenchmarks.mac      HmacSHA384          BC  thrpt   10   249.728 ± 0.190  ops/s
+MacBenchmarks.mac  HmacSHA512/224         JDK  thrpt   10   588.095 ± 0.446  ops/s
+MacBenchmarks.mac  HmacSHA512/224          BC  thrpt   10   249.755 ± 0.323  ops/s
+MacBenchmarks.mac  HmacSHA512/256         JDK  thrpt   10   587.825 ± 0.732  ops/s
+MacBenchmarks.mac  HmacSHA512/256          BC  thrpt   10   249.952 ± 0.328  ops/s
+MacBenchmarks.mac    HmacSHA3-224         JDK  thrpt   10   200.895 ± 0.376  ops/s
+MacBenchmarks.mac    HmacSHA3-224          BC  thrpt   10    76.100 ± 4.024  ops/s
+MacBenchmarks.mac    HmacSHA3-256         JDK  thrpt   10   190.794 ± 0.303  ops/s
+MacBenchmarks.mac    HmacSHA3-256          BC  thrpt   10    72.153 ± 4.366  ops/s
+MacBenchmarks.mac    HmacSHA3-384         JDK  thrpt   10   148.303 ± 0.419  ops/s
+MacBenchmarks.mac    HmacSHA3-384          BC  thrpt   10    57.630 ± 1.234  ops/s
+MacBenchmarks.mac    HmacSHA3-512         JDK  thrpt   10   103.676 ± 0.170  ops/s
+MacBenchmarks.mac    HmacSHA3-512          BC  thrpt   10    40.012 ± 0.054  ops/s
 
-# Message Digest
-Benchmark                (algorithm)  (provider)   Mode  Cnt     Score    Error  Units
-DigestBenchmarks.digest        SHA-1         JDK  thrpt   10  1617.138 ± 1.506  ops/s
-DigestBenchmarks.digest        SHA-1          BC  thrpt   10   222.476 ± 0.489  ops/s
-DigestBenchmarks.digest      SHA-224         JDK  thrpt   10  1516.658 ± 1.218  ops/s
-DigestBenchmarks.digest      SHA-224          BC  thrpt   10   145.266 ± 0.224  ops/s
-DigestBenchmarks.digest      SHA-256         JDK  thrpt   10  1516.110 ± 1.962  ops/s
-DigestBenchmarks.digest      SHA-256          BC  thrpt   10   155.760 ± 0.329  ops/s
-DigestBenchmarks.digest      SHA-384         JDK  thrpt   10   577.014 ± 1.360  ops/s
-DigestBenchmarks.digest      SHA-384          BC  thrpt   10   245.863 ± 0.542  ops/s
-DigestBenchmarks.digest  SHA-512/224         JDK  thrpt   10   576.566 ± 1.580  ops/s
-DigestBenchmarks.digest  SHA-512/224          BC  thrpt   10   246.494 ± 1.636  ops/s
-DigestBenchmarks.digest  SHA-512/256         JDK  thrpt   10   580.750 ± 1.092  ops/s
-DigestBenchmarks.digest  SHA-512/256          BC  thrpt   10   246.460 ± 0.631  ops/s
-DigestBenchmarks.digest     SHA3-224         JDK  thrpt   10   195.981 ± 3.463  ops/s
-DigestBenchmarks.digest     SHA3-224          BC  thrpt   10    77.583 ± 1.946  ops/s
-DigestBenchmarks.digest     SHA3-256         JDK  thrpt   10   184.413 ± 4.490  ops/s
-DigestBenchmarks.digest     SHA3-256          BC  thrpt   10    69.798 ± 4.061  ops/s
-DigestBenchmarks.digest     SHA3-384         JDK  thrpt   10   146.154 ± 1.085  ops/s
-DigestBenchmarks.digest     SHA3-384          BC  thrpt   10    53.284 ± 5.732  ops/s
-DigestBenchmarks.digest     SHA3-512         JDK  thrpt   10   100.418 ± 0.405  ops/s
-DigestBenchmarks.digest     SHA3-512          BC  thrpt   10    36.706 ± 0.291  ops/s
+Benchmark                         (algorithm)  (product)   Mode  Cnt     Score   Error  Units
+SignatureBenchmarks.sign        SHA1withECDSA        JDK  thrpt   10   748.126 ± 0.634  ops/s
+SignatureBenchmarks.sign        SHA1withECDSA         BC  thrpt   10   224.634 ± 0.225  ops/s
+SignatureBenchmarks.sign      SHA256withECDSA        JDK  thrpt   10   725.626 ± 1.863  ops/s
+SignatureBenchmarks.sign      SHA256withECDSA         BC  thrpt   10   156.086 ± 0.326  ops/s
+SignatureBenchmarks.sign    SHA3-256withECDSA        JDK  thrpt   10   167.552 ± 0.385  ops/s
+SignatureBenchmarks.sign    SHA3-256withECDSA         BC  thrpt   10    74.564 ± 0.863  ops/s
+SignatureBenchmarks.sign                EdDSA        JDK  thrpt   10   224.612 ± 0.985  ops/s
+SignatureBenchmarks.sign                EdDSA         BC  thrpt   10   122.570 ± 0.646  ops/s
+SignatureBenchmarks.sign          SHA1withRSA        JDK  thrpt   10   561.299 ± 4.403  ops/s
+SignatureBenchmarks.sign          SHA1withRSA         BC  thrpt   10   169.910 ± 2.544  ops/s
+SignatureBenchmarks.sign        SHA256withRSA        JDK  thrpt   10   547.189 ± 1.379  ops/s
+SignatureBenchmarks.sign        SHA256withRSA         BC  thrpt   10   127.672 ± 0.148  ops/s
+SignatureBenchmarks.sign      SHA3-256withRSA        JDK  thrpt   10   156.288 ± 0.243  ops/s
+SignatureBenchmarks.sign      SHA3-256withRSA         BC  thrpt   10    62.012 ± 0.894  ops/s
+SignatureBenchmarks.sign           RSASSA-PSS        JDK  thrpt   10   541.799 ± 0.902  ops/s
+SignatureBenchmarks.sign           RSASSA-PSS         BC  thrpt   10   126.433 ± 0.270  ops/s
 
-# Signature - Sign
-Benchmark                         (algorithm)  (product)   Mode  Cnt     Score    Error  Units
-SignatureBenchmarks.sign        SHA1withECDSA        JDK  thrpt   10   735.668 ±  1.168  ops/s
-SignatureBenchmarks.sign        SHA1withECDSA         BC  thrpt   10   220.784 ±  0.377  ops/s
-SignatureBenchmarks.sign      SHA256withECDSA        JDK  thrpt   10   713.406 ±  1.335  ops/s
-SignatureBenchmarks.sign      SHA256withECDSA         BC  thrpt   10   153.114 ±  0.423  ops/s
-SignatureBenchmarks.sign    SHA3-256withECDSA        JDK  thrpt   10   165.143 ±  0.336  ops/s
-SignatureBenchmarks.sign    SHA3-256withECDSA         BC  thrpt   10    69.716 ±  4.368  ops/s
-SignatureBenchmarks.sign                EdDSA        JDK  thrpt   10   220.720 ±  0.684  ops/s
-SignatureBenchmarks.sign                EdDSA         BC  thrpt   10   119.443 ±  0.277  ops/s
-SignatureBenchmarks.sign          SHA1withRSA        JDK  thrpt   10   550.177 ±  0.759  ops/s
-SignatureBenchmarks.sign          SHA1withRSA         BC  thrpt   10   166.852 ±  3.269  ops/s
-SignatureBenchmarks.sign        SHA256withRSA        JDK  thrpt   10   538.088 ±  1.131  ops/s
-SignatureBenchmarks.sign        SHA256withRSA         BC  thrpt   10   124.850 ±  0.373  ops/s
-SignatureBenchmarks.sign      SHA3-256withRSA        JDK  thrpt   10   152.817 ±  0.620  ops/s
-SignatureBenchmarks.sign      SHA3-256withRSA         BC  thrpt   10    63.247 ±  2.852  ops/s
-SignatureBenchmarks.sign           RSASSA-PSS        JDK  thrpt   10   533.372 ±  1.937  ops/s
-SignatureBenchmarks.sign           RSASSA-PSS         BC  thrpt   10   123.562 ±  0.659  ops/s
-
-# Signature - Verify
-SignatureBenchmarks.verify      SHA1withECDSA        JDK  thrpt   10   507.718 ±  2.644  ops/s
-SignatureBenchmarks.verify      SHA1withECDSA         BC  thrpt   10   224.511 ±  1.102  ops/s
-SignatureBenchmarks.verify    SHA256withECDSA        JDK  thrpt   10   485.031 ± 20.149  ops/s
-SignatureBenchmarks.verify    SHA256withECDSA         BC  thrpt   10   153.370 ±  1.886  ops/s
-SignatureBenchmarks.verify  SHA3-256withECDSA        JDK  thrpt   10   147.228 ±  2.923  ops/s
-SignatureBenchmarks.verify  SHA3-256withECDSA         BC  thrpt   10    68.016 ±  0.590  ops/s
-SignatureBenchmarks.verify              EdDSA        JDK  thrpt   10   365.973 ±  0.551  ops/s
-SignatureBenchmarks.verify              EdDSA         BC  thrpt   10   226.331 ±  0.481  ops/s
-SignatureBenchmarks.verify        SHA1withRSA        JDK  thrpt   10  1502.019 ±  1.731  ops/s
-SignatureBenchmarks.verify        SHA1withRSA         BC  thrpt   10   227.895 ±  0.498  ops/s
-SignatureBenchmarks.verify      SHA256withRSA        JDK  thrpt   10  1413.733 ±  2.100  ops/s
-SignatureBenchmarks.verify      SHA256withRSA         BC  thrpt   10   155.510 ±  0.460  ops/s
-SignatureBenchmarks.verify    SHA3-256withRSA        JDK  thrpt   10   185.593 ±  0.326  ops/s
-SignatureBenchmarks.verify    SHA3-256withRSA         BC  thrpt   10    68.083 ±  0.463  ops/s
-SignatureBenchmarks.verify         RSASSA-PSS        JDK  thrpt   10  1419.310 ±  1.390  ops/s
-SignatureBenchmarks.verify         RSASSA-PSS         BC  thrpt   10   154.962 ±  0.375  ops/s
+Benchmark                         (algorithm)  (product)   Mode  Cnt     Score   Error  Units
+SignatureBenchmarks.verify      SHA1withECDSA        JDK  thrpt   10   517.657 ± 0.455  ops/s
+SignatureBenchmarks.verify      SHA1withECDSA         BC  thrpt   10   228.874 ± 0.174  ops/s
+SignatureBenchmarks.verify    SHA256withECDSA        JDK  thrpt   10   505.651 ± 2.481  ops/s
+SignatureBenchmarks.verify    SHA256withECDSA         BC  thrpt   10   156.277 ± 1.552  ops/s
+SignatureBenchmarks.verify  SHA3-256withECDSA        JDK  thrpt   10   151.715 ± 0.718  ops/s
+SignatureBenchmarks.verify  SHA3-256withECDSA         BC  thrpt   10    68.553 ± 0.553  ops/s
+SignatureBenchmarks.verify              EdDSA        JDK  thrpt   10   368.814 ± 1.204  ops/s
+SignatureBenchmarks.verify              EdDSA         BC  thrpt   10   230.766 ± 1.019  ops/s
+SignatureBenchmarks.verify        SHA1withRSA        JDK  thrpt   10  1528.091 ± 0.965  ops/s
+SignatureBenchmarks.verify        SHA1withRSA         BC  thrpt   10   231.691 ± 0.337  ops/s
+SignatureBenchmarks.verify      SHA256withRSA        JDK  thrpt   10  1439.799 ± 0.491  ops/s
+SignatureBenchmarks.verify      SHA256withRSA         BC  thrpt   10   158.554 ± 0.223  ops/s
+SignatureBenchmarks.verify    SHA3-256withRSA        JDK  thrpt   10   189.292 ± 0.389  ops/s
+SignatureBenchmarks.verify    SHA3-256withRSA         BC  thrpt   10    74.731 ± 0.234  ops/s
+SignatureBenchmarks.verify         RSASSA-PSS        JDK  thrpt   10  1443.734 ± 1.296  ops/s
+SignatureBenchmarks.verify         RSASSA-PSS         BC  thrpt   10   157.165 ± 0.231  ops/s
 ```
